@@ -1,9 +1,9 @@
 /* Atomic offline shell. An update waits for explicit user activation. */
-const CACHE_NAME = 'movilidad360-shell-v36';
+const CACHE_NAME = 'movilidad360-shell-v37';
 const SHELL_FILES = ['/', '/cotizar/', '/flota/', '/ayuda/', '/nosotros/', '/trabaja-con-nosotros/', '/404.html',
- '/css/styles.css?v=36','/css/preview.css?v=36','/css/pages.css?v=36',
- '/js/core.js?v=36','/js/planner.js?v=36','/js/request-options.js?v=36','/js/geo.js?v=36','/js/ui.js?v=36','/js/data.js?v=36','/js/app.js?v=36',
- '/js/enhance.js?v=36','/js/site.js?v=36','/js/ga.js?v=36','/js/year.js?v=36'];
+ '/css/styles.css?v=37','/css/preview.css?v=37','/css/pages.css?v=37',
+ '/js/core.js?v=37','/js/planner.js?v=37','/js/request-options.js?v=37','/js/geo.js?v=37','/js/ui.js?v=37','/js/data.js?v=37','/js/app.js?v=37',
+ '/js/enhance.js?v=37','/js/site.js?v=37','/js/ga.js?v=37','/js/year.js?v=37'];
 self.addEventListener('install', event=>{
   event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL_FILES)));
 });

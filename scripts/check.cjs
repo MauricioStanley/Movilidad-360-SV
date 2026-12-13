@@ -22,12 +22,12 @@ for(const file of html){
   if(fs.existsSync(target)&&fs.statSync(target).isDirectory())target=path.join(target,'index.html');
   assert.ok(fs.existsSync(target),rel+' missing asset/link '+url);links++;
  }
- assert.ok(!/\?v=(?!36\b)\d+/.test(src),rel+' stale version');
+ assert.ok(!/\?v=(?!37\b)\d+/.test(src),rel+' stale version');
  assert.ok(!/<script async src="https:\/\/www.googletagmanager/.test(src),rel+' GA before consent');
 }
 const ctx={};vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.join(root,'js/data.js'),'utf8')+';globalThis.config=CONFIG;globalThis.vehicles=VEHICLES;',ctx);
 assert.equal(ctx.config.minFareUsd,2,'Do not silently change published minimum');
 assert.equal(ctx.config.petFee,1.99,'Preserve pet fee');
 for(const v of ctx.vehicles)for(const u of v.units||[])for(const p of [u.photo,u.driverPhoto].filter(Boolean))assert.ok(fs.existsSync(path.join(root,p)),p);
-assert.match(fs.readFileSync(path.join(root,'sw.js'),'utf8'),/shell-v36/);
+assert.match(fs.readFileSync(path.join(root,'sw.js'),'utf8'),/shell-v37/);
 console.log(`OK: JS syntax, ${html.length} HTML pages, ${links} internal links/assets, metadata, unique IDs, cache versions and fleet assets.`);
