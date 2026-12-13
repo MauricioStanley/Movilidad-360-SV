@@ -2130,9 +2130,7 @@
     // Vehicle photos change only when the user opens/navigates the fleet viewer.
   }
 
-  // Junta los conductores reales desde VEHICLES (un mismo conductor puede
-  // manejar más de una unidad, ej. Edwin maneja el Spark y el Forland — en
-  // ese caso aparece una sola vez con ambos tipos de vehículo listados).
+  // Cada conductor aparece una sola vez, aunque maneje varias unidades.
   function collectDrivers() {
     const map = new Map();
     VEHICLES.forEach((v) => {

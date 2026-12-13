@@ -200,9 +200,8 @@ const TESTIMONIALS = [
    que probablemente lo recogerá. Se le enviará el vehículo que esté
    disponible en el momento del viaje.
 
-   Cada "unit" es un vehículo real de la flota. La placa, marca/modelo,
-   color y los datos del conductor (nombre, foto, viajes, experiencia)
-   son reales para las cuatro unidades del Sedán y para el Pick up.
+   Cada "unit" representa un vehículo activo de la flota. Al retirar
+   una unidad, revisa también las fotos de la portada y de su conductor.
    "rating" es opcional — solo se muestra si la unidad lo trae; no
    inventar un número si no hay calificación real todavía. */
 const VEHICLES = [
@@ -212,16 +211,6 @@ const VEHICLES = [
     desc: "Ideal para viajes locales y traslados individuales o en pareja. Te enviamos el sedán disponible en el momento.",
     icon: "sedan",
     units: [
-      {
-        photo: "img/vehicles/sedan-1.jpg",
-        model: "Kia Rio LX 2008",
-        color: "Negro",
-        plate: "P727-374",
-        driverName: "Antonio Hernández",
-        driverPhoto: "img/drivers/antonio-hernandez.jpg",
-        trips: 4200,
-        experience: "6 años de experiencia",
-      },
       {
         photo: "img/vehicles/sedan-2.jpg",
         model: "Honda Fit 2007",
@@ -242,16 +231,6 @@ const VEHICLES = [
         trips: 600,
         experience: "2 años de experiencia",
       },
-      {
-        photo: "img/vehicles/sedan-4.jpg",
-        model: "Chevrolet Spark GT 2013",
-        color: "Plateado",
-        plate: "P293-808",
-        driverName: "Edwin Mauricio Huezo Rosales",
-        driverPhoto: "img/drivers/edwin-huezo.jpg",
-        trips: 560,
-        experience: "2 años de experiencia",
-      },
     ],
   },
   {
@@ -267,24 +246,6 @@ const VEHICLES = [
     desc: "Perfecta para grupos grandes, tours y viajes interdepartamentales.",
     icon: "van",
     units: [],
-  },
-  {
-    type: "Pick up",
-    capacity: "Mudanzas y carga",
-    desc: "Para mudanzas pequeñas, muebles y carga voluminosa.",
-    icon: "pickup",
-    units: [
-      {
-        photo: "img/vehicles/pickup-1.jpg",
-        model: "Forland F200 Pro T5 C35",
-        color: "Blanco",
-        plate: "P65-31C",
-        driverName: "Edwin Mauricio Huezo Rosales",
-        driverPhoto: "img/drivers/edwin-huezo.jpg",
-        trips: 560,
-        experience: "2 años de experiencia",
-      },
-    ],
   },
 ];
 
